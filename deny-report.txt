@@ -1,0 +1,1224 @@
+2025-09-02 11:58:44 [WARN] unable to find a config path, falling back to default config
+error[rejected]: failed to satisfy license requirements
+   ┌─ /home/cbq2kor/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/aho-corasick-1.1.3/Cargo.toml:35:12
+   │
+35 │ license = "Unlicense OR MIT"
+   │            ━━━━━━━━━────━━━
+   │            │            │
+   │            │            rejected: license is not explicitly allowed
+   │            rejected: license is not explicitly allowed
+   │
+   ├ Unlicense - The Unlicense:
+   ├   - OSI approved
+   ├   - FSF Free/Libre
+   ├ MIT - MIT License:
+   ├   - OSI approved
+   ├   - FSF Free/Libre
+   ├ aho-corasick v1.1.3
+     ├── regex v1.11.2
+     │   ├── choose v1.3.7
+     │   ├── criterion v0.5.1
+     │   │   └── (dev) choose v1.3.7 (*)
+     │   └── predicates v3.1.3
+     │       ├── assert_cmd v2.0.17
+     │       │   └── (dev) choose v1.3.7 (*)
+     │       └── (dev) choose v1.3.7 (*)
+     └── regex-automata v0.4.10
+         ├── bstr v1.12.0
+         │   └── assert_cmd v2.0.17 (*)
+         └── regex v1.11.2 (*)
+
+error[rejected]: failed to satisfy license requirements
+   ┌─ /home/cbq2kor/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/anstream-0.6.20/Cargo.toml:42:12
+   │
+42 │ license = "MIT OR Apache-2.0"
+   │            ━━━────━━━━━━━━━━
+   │            │      │
+   │            │      rejected: license is not explicitly allowed
+   │            rejected: license is not explicitly allowed
+   │
+   ├ MIT - MIT License:
+   ├   - OSI approved
+   ├   - FSF Free/Libre
+   ├ Apache-2.0 - Apache License 2.0:
+   ├   - OSI approved
+   ├   - FSF Free/Libre
+   ├ anstream v0.6.20
+     └── clap_builder v4.5.46
+         └── clap v4.5.46
+             ├── choose v1.3.7
+             └── criterion v0.5.1
+                 └── (dev) choose v1.3.7 (*)
+
+error[rejected]: failed to satisfy license requirements
+   ┌─ /home/cbq2kor/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/anstyle-1.0.11/Cargo.toml:41:12
+   │
+41 │ license = "MIT OR Apache-2.0"
+   │            ━━━────━━━━━━━━━━
+   │            │      │
+   │            │      rejected: license is not explicitly allowed
+   │            rejected: license is not explicitly allowed
+   │
+   ├ MIT - MIT License:
+   ├   - OSI approved
+   ├   - FSF Free/Libre
+   ├ Apache-2.0 - Apache License 2.0:
+   ├   - OSI approved
+   ├   - FSF Free/Libre
+   ├ anstyle v1.0.11
+     ├── anstream v0.6.20
+     │   └── clap_builder v4.5.46
+     │       └── clap v4.5.46
+     │           ├── choose v1.3.7
+     │           └── criterion v0.5.1
+     │               └── (dev) choose v1.3.7 (*)
+     ├── anstyle-wincon v3.0.10
+     │   └── anstream v0.6.20 (*)
+     ├── assert_cmd v2.0.17
+     │   └── (dev) choose v1.3.7 (*)
+     ├── clap_builder v4.5.46 (*)
+     └── predicates v3.1.3
+         ├── assert_cmd v2.0.17 (*)
+         └── (dev) choose v1.3.7 (*)
+
+error[rejected]: failed to satisfy license requirements
+   ┌─ /home/cbq2kor/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/anstyle-parse-0.2.7/Cargo.toml:41:12
+   │
+41 │ license = "MIT OR Apache-2.0"
+   │            ━━━────━━━━━━━━━━
+   │            │      │
+   │            │      rejected: license is not explicitly allowed
+   │            rejected: license is not explicitly allowed
+   │
+   ├ MIT - MIT License:
+   ├   - OSI approved
+   ├   - FSF Free/Libre
+   ├ Apache-2.0 - Apache License 2.0:
+   ├   - OSI approved
+   ├   - FSF Free/Libre
+   ├ anstyle-parse v0.2.7
+     └── anstream v0.6.20
+         └── clap_builder v4.5.46
+             └── clap v4.5.46
+                 ├── choose v1.3.7
+                 └── criterion v0.5.1
+                     └── (dev) choose v1.3.7 (*)
+
+error[rejected]: failed to satisfy license requirements
+   ┌─ /home/cbq2kor/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/anstyle-query-1.1.4/Cargo.toml:42:12
+   │
+42 │ license = "MIT OR Apache-2.0"
+   │            ━━━────━━━━━━━━━━
+   │            │      │
+   │            │      rejected: license is not explicitly allowed
+   │            rejected: license is not explicitly allowed
+   │
+   ├ MIT - MIT License:
+   ├   - OSI approved
+   ├   - FSF Free/Libre
+   ├ Apache-2.0 - Apache License 2.0:
+   ├   - OSI approved
+   ├   - FSF Free/Libre
+   ├ anstyle-query v1.1.4
+     └── anstream v0.6.20
+         └── clap_builder v4.5.46
+             └── clap v4.5.46
+                 ├── choose v1.3.7
+                 └── criterion v0.5.1
+                     └── (dev) choose v1.3.7 (*)
+
+error[rejected]: failed to satisfy license requirements
+   ┌─ /home/cbq2kor/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/anstyle-wincon-3.0.10/Cargo.toml:41:12
+   │
+41 │ license = "MIT OR Apache-2.0"
+   │            ━━━────━━━━━━━━━━
+   │            │      │
+   │            │      rejected: license is not explicitly allowed
+   │            rejected: license is not explicitly allowed
+   │
+   ├ MIT - MIT License:
+   ├   - OSI approved
+   ├   - FSF Free/Libre
+   ├ Apache-2.0 - Apache License 2.0:
+   ├   - OSI approved
+   ├   - FSF Free/Libre
+   ├ anstyle-wincon v3.0.10
+     └── anstream v0.6.20
+         └── clap_builder v4.5.46
+             └── clap v4.5.46
+                 ├── choose v1.3.7
+                 └── criterion v0.5.1
+                     └── (dev) choose v1.3.7 (*)
+
+error[rejected]: failed to satisfy license requirements
+   ┌─ /home/cbq2kor/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/backslash-0.2.0/Cargo.toml:22:12
+   │
+22 │ license = "GPL-3.0-or-later"
+   │            ━━━━━━━━━━━━━━━━
+   │            │
+   │            rejected: license is not explicitly allowed
+   │
+   ├ GPL-3.0-or-later - GNU General Public License v3.0 or later:
+   ├   - OSI approved
+   ├   - FSF Free/Libre
+   ├   - Copyleft
+   ├ backslash v0.2.0
+     └── choose v1.3.7
+
+error[rejected]: failed to satisfy license requirements
+  ┌─ /home/cbq2kor/Desktop/temp/Turing/Prompt1/choose/Cargo.toml:6:12
+  │
+6 │ license = "GPL-3.0-or-later"
+  │            ━━━━━━━━━━━━━━━━
+  │            │
+  │            rejected: license is not explicitly allowed
+  │
+  ├ GPL-3.0-or-later - GNU General Public License v3.0 or later:
+  ├   - OSI approved
+  ├   - FSF Free/Libre
+  ├   - Copyleft
+  ├ choose v1.3.7
+
+error[rejected]: failed to satisfy license requirements
+   ┌─ /home/cbq2kor/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/clap-4.5.46/Cargo.toml:41:12
+   │
+41 │ license = "MIT OR Apache-2.0"
+   │            ━━━────━━━━━━━━━━
+   │            │      │
+   │            │      rejected: license is not explicitly allowed
+   │            rejected: license is not explicitly allowed
+   │
+   ├ MIT - MIT License:
+   ├   - OSI approved
+   ├   - FSF Free/Libre
+   ├ Apache-2.0 - Apache License 2.0:
+   ├   - OSI approved
+   ├   - FSF Free/Libre
+   ├ clap v4.5.46
+     ├── choose v1.3.7
+     └── criterion v0.5.1
+         └── (dev) choose v1.3.7 (*)
+
+error[rejected]: failed to satisfy license requirements
+   ┌─ /home/cbq2kor/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/clap_builder-4.5.46/Cargo.toml:41:12
+   │
+41 │ license = "MIT OR Apache-2.0"
+   │            ━━━────━━━━━━━━━━
+   │            │      │
+   │            │      rejected: license is not explicitly allowed
+   │            rejected: license is not explicitly allowed
+   │
+   ├ MIT - MIT License:
+   ├   - OSI approved
+   ├   - FSF Free/Libre
+   ├ Apache-2.0 - Apache License 2.0:
+   ├   - OSI approved
+   ├   - FSF Free/Libre
+   ├ clap_builder v4.5.46
+     └── clap v4.5.46
+         ├── choose v1.3.7
+         └── criterion v0.5.1
+             └── (dev) choose v1.3.7 (*)
+
+error[rejected]: failed to satisfy license requirements
+   ┌─ /home/cbq2kor/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/clap_derive-4.5.45/Cargo.toml:44:12
+   │
+44 │ license = "MIT OR Apache-2.0"
+   │            ━━━────━━━━━━━━━━
+   │            │      │
+   │            │      rejected: license is not explicitly allowed
+   │            rejected: license is not explicitly allowed
+   │
+   ├ MIT - MIT License:
+   ├   - OSI approved
+   ├   - FSF Free/Libre
+   ├ Apache-2.0 - Apache License 2.0:
+   ├   - OSI approved
+   ├   - FSF Free/Libre
+   ├ clap_derive v4.5.45
+     └── clap v4.5.46
+         ├── choose v1.3.7
+         └── criterion v0.5.1
+             └── (dev) choose v1.3.7 (*)
+
+error[rejected]: failed to satisfy license requirements
+   ┌─ /home/cbq2kor/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/clap_lex-0.7.5/Cargo.toml:41:12
+   │
+41 │ license = "MIT OR Apache-2.0"
+   │            ━━━────━━━━━━━━━━
+   │            │      │
+   │            │      rejected: license is not explicitly allowed
+   │            rejected: license is not explicitly allowed
+   │
+   ├ MIT - MIT License:
+   ├   - OSI approved
+   ├   - FSF Free/Libre
+   ├ Apache-2.0 - Apache License 2.0:
+   ├   - OSI approved
+   ├   - FSF Free/Libre
+   ├ clap_lex v0.7.5
+     └── clap_builder v4.5.46
+         └── clap v4.5.46
+             ├── choose v1.3.7
+             └── criterion v0.5.1
+                 └── (dev) choose v1.3.7 (*)
+
+error[rejected]: failed to satisfy license requirements
+   ┌─ /home/cbq2kor/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/colorchoice-1.0.4/Cargo.toml:42:12
+   │
+42 │ license = "MIT OR Apache-2.0"
+   │            ━━━────━━━━━━━━━━
+   │            │      │
+   │            │      rejected: license is not explicitly allowed
+   │            rejected: license is not explicitly allowed
+   │
+   ├ MIT - MIT License:
+   ├   - OSI approved
+   ├   - FSF Free/Libre
+   ├ Apache-2.0 - Apache License 2.0:
+   ├   - OSI approved
+   ├   - FSF Free/Libre
+   ├ colorchoice v1.0.4
+     └── anstream v0.6.20
+         └── clap_builder v4.5.46
+             └── clap v4.5.46
+                 ├── choose v1.3.7
+                 └── criterion v0.5.1
+                     └── (dev) choose v1.3.7 (*)
+
+error[rejected]: failed to satisfy license requirements
+   ┌─ /home/cbq2kor/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/heck-0.5.0/Cargo.toml:33:12
+   │
+33 │ license = "MIT OR Apache-2.0"
+   │            ━━━────━━━━━━━━━━
+   │            │      │
+   │            │      rejected: license is not explicitly allowed
+   │            rejected: license is not explicitly allowed
+   │
+   ├ MIT - MIT License:
+   ├   - OSI approved
+   ├   - FSF Free/Libre
+   ├ Apache-2.0 - Apache License 2.0:
+   ├   - OSI approved
+   ├   - FSF Free/Libre
+   ├ heck v0.5.0
+     └── clap_derive v4.5.45
+         └── clap v4.5.46
+             ├── choose v1.3.7
+             └── criterion v0.5.1
+                 └── (dev) choose v1.3.7 (*)
+
+error[rejected]: failed to satisfy license requirements
+   ┌─ /home/cbq2kor/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/is_terminal_polyfill-1.70.1/Cargo.toml:36:12
+   │
+36 │ license = "MIT OR Apache-2.0"
+   │            ━━━────━━━━━━━━━━
+   │            │      │
+   │            │      rejected: license is not explicitly allowed
+   │            rejected: license is not explicitly allowed
+   │
+   ├ MIT - MIT License:
+   ├   - OSI approved
+   ├   - FSF Free/Libre
+   ├ Apache-2.0 - Apache License 2.0:
+   ├   - OSI approved
+   ├   - FSF Free/Libre
+   ├ is_terminal_polyfill v1.70.1
+     └── anstream v0.6.20
+         └── clap_builder v4.5.46
+             └── clap v4.5.46
+                 ├── choose v1.3.7
+                 └── criterion v0.5.1
+                     └── (dev) choose v1.3.7 (*)
+
+error[rejected]: failed to satisfy license requirements
+   ┌─ /home/cbq2kor/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/lazy_static-1.5.0/Cargo.toml:30:12
+   │
+30 │ license = "MIT OR Apache-2.0"
+   │            ━━━────━━━━━━━━━━
+   │            │      │
+   │            │      rejected: license is not explicitly allowed
+   │            rejected: license is not explicitly allowed
+   │
+   ├ MIT - MIT License:
+   ├   - OSI approved
+   ├   - FSF Free/Libre
+   ├ Apache-2.0 - Apache License 2.0:
+   ├   - OSI approved
+   ├   - FSF Free/Libre
+   ├ lazy_static v1.5.0
+     ├── choose v1.3.7
+     └── proptest v1.7.0
+         └── (dev) choose v1.3.7 (*)
+
+error[rejected]: failed to satisfy license requirements
+   ┌─ /home/cbq2kor/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/memchr-2.7.5/Cargo.toml:48:12
+   │
+48 │ license = "Unlicense OR MIT"
+   │            ━━━━━━━━━────━━━
+   │            │            │
+   │            │            rejected: license is not explicitly allowed
+   │            rejected: license is not explicitly allowed
+   │
+   ├ Unlicense - The Unlicense:
+   ├   - OSI approved
+   ├   - FSF Free/Libre
+   ├ MIT - MIT License:
+   ├   - OSI approved
+   ├   - FSF Free/Libre
+   ├ memchr v2.7.5
+     ├── aho-corasick v1.1.3
+     │   ├── regex v1.11.2
+     │   │   ├── choose v1.3.7
+     │   │   ├── criterion v0.5.1
+     │   │   │   └── (dev) choose v1.3.7 (*)
+     │   │   └── predicates v3.1.3
+     │   │       ├── assert_cmd v2.0.17
+     │   │       │   └── (dev) choose v1.3.7 (*)
+     │   │       └── (dev) choose v1.3.7 (*)
+     │   └── regex-automata v0.4.10
+     │       ├── bstr v1.12.0
+     │       │   └── assert_cmd v2.0.17 (*)
+     │       └── regex v1.11.2 (*)
+     ├── bstr v1.12.0 (*)
+     ├── regex v1.11.2 (*)
+     ├── regex-automata v0.4.10 (*)
+     └── serde_json v1.0.143
+         ├── criterion v0.5.1 (*)
+         └── tinytemplate v1.2.1
+             └── criterion v0.5.1 (*)
+
+error[rejected]: failed to satisfy license requirements
+   ┌─ /home/cbq2kor/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/once_cell_polyfill-1.70.1/Cargo.toml:37:12
+   │
+37 │ license = "MIT OR Apache-2.0"
+   │            ━━━────━━━━━━━━━━
+   │            │      │
+   │            │      rejected: license is not explicitly allowed
+   │            rejected: license is not explicitly allowed
+   │
+   ├ MIT - MIT License:
+   ├   - OSI approved
+   ├   - FSF Free/Libre
+   ├ Apache-2.0 - Apache License 2.0:
+   ├   - OSI approved
+   ├   - FSF Free/Libre
+   ├ once_cell_polyfill v1.70.1
+     └── anstyle-wincon v3.0.10
+         └── anstream v0.6.20
+             └── clap_builder v4.5.46
+                 └── clap v4.5.46
+                     ├── choose v1.3.7
+                     └── criterion v0.5.1
+                         └── (dev) choose v1.3.7 (*)
+
+error[rejected]: failed to satisfy license requirements
+   ┌─ /home/cbq2kor/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/proc-macro2-1.0.101/Cargo.toml:35:12
+   │
+35 │ license = "MIT OR Apache-2.0"
+   │            ━━━────━━━━━━━━━━
+   │            │      │
+   │            │      rejected: license is not explicitly allowed
+   │            rejected: license is not explicitly allowed
+   │
+   ├ MIT - MIT License:
+   ├   - OSI approved
+   ├   - FSF Free/Libre
+   ├ Apache-2.0 - Apache License 2.0:
+   ├   - OSI approved
+   ├   - FSF Free/Libre
+   ├ proc-macro2 v1.0.101
+     ├── clap_derive v4.5.45
+     │   └── clap v4.5.46
+     │       ├── choose v1.3.7
+     │       └── criterion v0.5.1
+     │           └── (dev) choose v1.3.7 (*)
+     ├── quote v1.0.40
+     │   ├── clap_derive v4.5.45 (*)
+     │   ├── serde_derive v1.0.219
+     │   │   ├── criterion v0.5.1 (*)
+     │   │   └── serde v1.0.219
+     │   │       ├── ciborium v0.2.2
+     │   │       │   └── criterion v0.5.1 (*)
+     │   │       ├── criterion v0.5.1 (*)
+     │   │       ├── serde_json v1.0.143
+     │   │       │   ├── criterion v0.5.1 (*)
+     │   │       │   └── tinytemplate v1.2.1
+     │   │       │       └── criterion v0.5.1 (*)
+     │   │       └── tinytemplate v1.2.1 (*)
+     │   ├── syn v2.0.106
+     │   │   ├── clap_derive v4.5.45 (*)
+     │   │   ├── serde_derive v1.0.219 (*)
+     │   │   ├── wasm-bindgen-backend v0.2.100
+     │   │   │   └── wasm-bindgen-macro-support v0.2.100
+     │   │   │       └── wasm-bindgen-macro v0.2.100
+     │   │   │           └── wasm-bindgen v0.2.100
+     │   │   │               ├── js-sys v0.3.77
+     │   │   │               │   └── web-sys v0.3.77
+     │   │   │               │       └── plotters v0.3.7
+     │   │   │               │           └── criterion v0.5.1 (*)
+     │   │   │               ├── plotters v0.3.7 (*)
+     │   │   │               └── web-sys v0.3.77 (*)
+     │   │   └── wasm-bindgen-macro-support v0.2.100 (*)
+     │   ├── wasm-bindgen-backend v0.2.100 (*)
+     │   ├── wasm-bindgen-macro v0.2.100 (*)
+     │   └── wasm-bindgen-macro-support v0.2.100 (*)
+     ├── serde_derive v1.0.219 (*)
+     ├── syn v2.0.106 (*)
+     ├── wasm-bindgen-backend v0.2.100 (*)
+     └── wasm-bindgen-macro-support v0.2.100 (*)
+
+error[rejected]: failed to satisfy license requirements
+   ┌─ /home/cbq2kor/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/quote-1.0.40/Cargo.toml:32:12
+   │
+32 │ license = "MIT OR Apache-2.0"
+   │            ━━━────━━━━━━━━━━
+   │            │      │
+   │            │      rejected: license is not explicitly allowed
+   │            rejected: license is not explicitly allowed
+   │
+   ├ MIT - MIT License:
+   ├   - OSI approved
+   ├   - FSF Free/Libre
+   ├ Apache-2.0 - Apache License 2.0:
+   ├   - OSI approved
+   ├   - FSF Free/Libre
+   ├ quote v1.0.40
+     ├── clap_derive v4.5.45
+     │   └── clap v4.5.46
+     │       ├── choose v1.3.7
+     │       └── criterion v0.5.1
+     │           └── (dev) choose v1.3.7 (*)
+     ├── serde_derive v1.0.219
+     │   ├── criterion v0.5.1 (*)
+     │   └── serde v1.0.219
+     │       ├── ciborium v0.2.2
+     │       │   └── criterion v0.5.1 (*)
+     │       ├── criterion v0.5.1 (*)
+     │       ├── serde_json v1.0.143
+     │       │   ├── criterion v0.5.1 (*)
+     │       │   └── tinytemplate v1.2.1
+     │       │       └── criterion v0.5.1 (*)
+     │       └── tinytemplate v1.2.1 (*)
+     ├── syn v2.0.106
+     │   ├── clap_derive v4.5.45 (*)
+     │   ├── serde_derive v1.0.219 (*)
+     │   ├── wasm-bindgen-backend v0.2.100
+     │   │   └── wasm-bindgen-macro-support v0.2.100
+     │   │       └── wasm-bindgen-macro v0.2.100
+     │   │           └── wasm-bindgen v0.2.100
+     │   │               ├── js-sys v0.3.77
+     │   │               │   └── web-sys v0.3.77
+     │   │               │       └── plotters v0.3.7
+     │   │               │           └── criterion v0.5.1 (*)
+     │   │               ├── plotters v0.3.7 (*)
+     │   │               └── web-sys v0.3.77 (*)
+     │   └── wasm-bindgen-macro-support v0.2.100 (*)
+     ├── wasm-bindgen-backend v0.2.100 (*)
+     ├── wasm-bindgen-macro v0.2.100 (*)
+     └── wasm-bindgen-macro-support v0.2.100 (*)
+
+error[rejected]: failed to satisfy license requirements
+   ┌─ /home/cbq2kor/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/regex-1.11.2/Cargo.toml:41:12
+   │
+41 │ license = "MIT OR Apache-2.0"
+   │            ━━━────━━━━━━━━━━
+   │            │      │
+   │            │      rejected: license is not explicitly allowed
+   │            rejected: license is not explicitly allowed
+   │
+   ├ MIT - MIT License:
+   ├   - OSI approved
+   ├   - FSF Free/Libre
+   ├ Apache-2.0 - Apache License 2.0:
+   ├   - OSI approved
+   ├   - FSF Free/Libre
+   ├ regex v1.11.2
+     ├── choose v1.3.7
+     ├── criterion v0.5.1
+     │   └── (dev) choose v1.3.7 (*)
+     └── predicates v3.1.3
+         ├── assert_cmd v2.0.17
+         │   └── (dev) choose v1.3.7 (*)
+         └── (dev) choose v1.3.7 (*)
+
+error[rejected]: failed to satisfy license requirements
+   ┌─ /home/cbq2kor/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/regex-automata-0.4.10/Cargo.toml:39:12
+   │
+39 │ license = "MIT OR Apache-2.0"
+   │            ━━━────━━━━━━━━━━
+   │            │      │
+   │            │      rejected: license is not explicitly allowed
+   │            rejected: license is not explicitly allowed
+   │
+   ├ MIT - MIT License:
+   ├   - OSI approved
+   ├   - FSF Free/Libre
+   ├ Apache-2.0 - Apache License 2.0:
+   ├   - OSI approved
+   ├   - FSF Free/Libre
+   ├ regex-automata v0.4.10
+     ├── bstr v1.12.0
+     │   └── assert_cmd v2.0.17
+     │       └── (dev) choose v1.3.7
+     └── regex v1.11.2
+         ├── choose v1.3.7 (*)
+         ├── criterion v0.5.1
+         │   └── (dev) choose v1.3.7 (*)
+         └── predicates v3.1.3
+             ├── assert_cmd v2.0.17 (*)
+             └── (dev) choose v1.3.7 (*)
+
+error[rejected]: failed to satisfy license requirements
+   ┌─ /home/cbq2kor/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/regex-syntax-0.8.6/Cargo.toml:31:12
+   │
+31 │ license = "MIT OR Apache-2.0"
+   │            ━━━────━━━━━━━━━━
+   │            │      │
+   │            │      rejected: license is not explicitly allowed
+   │            rejected: license is not explicitly allowed
+   │
+   ├ MIT - MIT License:
+   ├   - OSI approved
+   ├   - FSF Free/Libre
+   ├ Apache-2.0 - Apache License 2.0:
+   ├   - OSI approved
+   ├   - FSF Free/Libre
+   ├ regex-syntax v0.8.6
+     ├── proptest v1.7.0
+     │   └── (dev) choose v1.3.7
+     ├── regex v1.11.2
+     │   ├── choose v1.3.7 (*)
+     │   ├── criterion v0.5.1
+     │   │   └── (dev) choose v1.3.7 (*)
+     │   └── predicates v3.1.3
+     │       ├── assert_cmd v2.0.17
+     │       │   └── (dev) choose v1.3.7 (*)
+     │       └── (dev) choose v1.3.7 (*)
+     └── regex-automata v0.4.10
+         ├── bstr v1.12.0
+         │   └── assert_cmd v2.0.17 (*)
+         └── regex v1.11.2 (*)
+
+error[rejected]: failed to satisfy license requirements
+   ┌─ /home/cbq2kor/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/strsim-0.11.1/Cargo.toml:39:12
+   │
+39 │ license = "MIT"
+   │            ━━━
+   │            │
+   │            rejected: license is not explicitly allowed
+   │
+   ├ MIT - MIT License:
+   ├   - OSI approved
+   ├   - FSF Free/Libre
+   ├ strsim v0.11.1
+     └── clap_builder v4.5.46
+         └── clap v4.5.46
+             ├── choose v1.3.7
+             └── criterion v0.5.1
+                 └── (dev) choose v1.3.7 (*)
+
+error[rejected]: failed to satisfy license requirements
+   ┌─ /home/cbq2kor/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/syn-2.0.106/Cargo.toml:44:12
+   │
+44 │ license = "MIT OR Apache-2.0"
+   │            ━━━────━━━━━━━━━━
+   │            │      │
+   │            │      rejected: license is not explicitly allowed
+   │            rejected: license is not explicitly allowed
+   │
+   ├ MIT - MIT License:
+   ├   - OSI approved
+   ├   - FSF Free/Libre
+   ├ Apache-2.0 - Apache License 2.0:
+   ├   - OSI approved
+   ├   - FSF Free/Libre
+   ├ syn v2.0.106
+     ├── clap_derive v4.5.45
+     │   └── clap v4.5.46
+     │       ├── choose v1.3.7
+     │       └── criterion v0.5.1
+     │           └── (dev) choose v1.3.7 (*)
+     ├── serde_derive v1.0.219
+     │   ├── criterion v0.5.1 (*)
+     │   └── serde v1.0.219
+     │       ├── ciborium v0.2.2
+     │       │   └── criterion v0.5.1 (*)
+     │       ├── criterion v0.5.1 (*)
+     │       ├── serde_json v1.0.143
+     │       │   ├── criterion v0.5.1 (*)
+     │       │   └── tinytemplate v1.2.1
+     │       │       └── criterion v0.5.1 (*)
+     │       └── tinytemplate v1.2.1 (*)
+     ├── wasm-bindgen-backend v0.2.100
+     │   └── wasm-bindgen-macro-support v0.2.100
+     │       └── wasm-bindgen-macro v0.2.100
+     │           └── wasm-bindgen v0.2.100
+     │               ├── js-sys v0.3.77
+     │               │   └── web-sys v0.3.77
+     │               │       └── plotters v0.3.7
+     │               │           └── criterion v0.5.1 (*)
+     │               ├── plotters v0.3.7 (*)
+     │               └── web-sys v0.3.77 (*)
+     └── wasm-bindgen-macro-support v0.2.100 (*)
+
+error[rejected]: failed to satisfy license requirements
+   ┌─ /home/cbq2kor/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/unicode-ident-1.0.18/Cargo.toml:36:13
+   │
+36 │ license = "(MIT OR Apache-2.0) AND Unicode-3.0"
+   │            ─━━━────━━━━━━━━━━──────━━━━━━━━━━━
+   │             │      │               │
+   │             │      │               rejected: license is not explicitly allowed
+   │             │      rejected: license is not explicitly allowed
+   │             rejected: license is not explicitly allowed
+   │
+   ├ MIT - MIT License:
+   ├   - OSI approved
+   ├   - FSF Free/Libre
+   ├ Apache-2.0 - Apache License 2.0:
+   ├   - OSI approved
+   ├   - FSF Free/Libre
+   ├ Unicode-3.0 - Unicode License v3:
+   ├   - OSI approved
+   ├ unicode-ident v1.0.18
+     ├── proc-macro2 v1.0.101
+     │   ├── clap_derive v4.5.45
+     │   │   └── clap v4.5.46
+     │   │       ├── choose v1.3.7
+     │   │       └── criterion v0.5.1
+     │   │           └── (dev) choose v1.3.7 (*)
+     │   ├── quote v1.0.40
+     │   │   ├── clap_derive v4.5.45 (*)
+     │   │   ├── serde_derive v1.0.219
+     │   │   │   ├── criterion v0.5.1 (*)
+     │   │   │   └── serde v1.0.219
+     │   │   │       ├── ciborium v0.2.2
+     │   │   │       │   └── criterion v0.5.1 (*)
+     │   │   │       ├── criterion v0.5.1 (*)
+     │   │   │       ├── serde_json v1.0.143
+     │   │   │       │   ├── criterion v0.5.1 (*)
+     │   │   │       │   └── tinytemplate v1.2.1
+     │   │   │       │       └── criterion v0.5.1 (*)
+     │   │   │       └── tinytemplate v1.2.1 (*)
+     │   │   ├── syn v2.0.106
+     │   │   │   ├── clap_derive v4.5.45 (*)
+     │   │   │   ├── serde_derive v1.0.219 (*)
+     │   │   │   ├── wasm-bindgen-backend v0.2.100
+     │   │   │   │   └── wasm-bindgen-macro-support v0.2.100
+     │   │   │   │       └── wasm-bindgen-macro v0.2.100
+     │   │   │   │           └── wasm-bindgen v0.2.100
+     │   │   │   │               ├── js-sys v0.3.77
+     │   │   │   │               │   └── web-sys v0.3.77
+     │   │   │   │               │       └── plotters v0.3.7
+     │   │   │   │               │           └── criterion v0.5.1 (*)
+     │   │   │   │               ├── plotters v0.3.7 (*)
+     │   │   │   │               └── web-sys v0.3.77 (*)
+     │   │   │   └── wasm-bindgen-macro-support v0.2.100 (*)
+     │   │   ├── wasm-bindgen-backend v0.2.100 (*)
+     │   │   ├── wasm-bindgen-macro v0.2.100 (*)
+     │   │   └── wasm-bindgen-macro-support v0.2.100 (*)
+     │   ├── serde_derive v1.0.219 (*)
+     │   ├── syn v2.0.106 (*)
+     │   ├── wasm-bindgen-backend v0.2.100 (*)
+     │   └── wasm-bindgen-macro-support v0.2.100 (*)
+     ├── syn v2.0.106 (*)
+     └── wasm-bindgen-shared v0.2.100
+         ├── wasm-bindgen-backend v0.2.100 (*)
+         └── wasm-bindgen-macro-support v0.2.100 (*)
+
+error[rejected]: failed to satisfy license requirements
+   ┌─ /home/cbq2kor/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/utf8parse-0.2.2/Cargo.toml:37:12
+   │
+37 │ license = "Apache-2.0 OR MIT"
+   │            ━━━━━━━━━━────━━━
+   │            │             │
+   │            │             rejected: license is not explicitly allowed
+   │            rejected: license is not explicitly allowed
+   │
+   ├ Apache-2.0 - Apache License 2.0:
+   ├   - OSI approved
+   ├   - FSF Free/Libre
+   ├ MIT - MIT License:
+   ├   - OSI approved
+   ├   - FSF Free/Libre
+   ├ utf8parse v0.2.2
+     ├── anstream v0.6.20
+     │   └── clap_builder v4.5.46
+     │       └── clap v4.5.46
+     │           ├── choose v1.3.7
+     │           └── criterion v0.5.1
+     │               └── (dev) choose v1.3.7 (*)
+     └── anstyle-parse v0.2.7
+         └── anstream v0.6.20 (*)
+
+error[rejected]: failed to satisfy license requirements
+   ┌─ /home/cbq2kor/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/windows-link-0.1.3/Cargo.toml:26:12
+   │
+26 │ license = "MIT OR Apache-2.0"
+   │            ━━━────━━━━━━━━━━
+   │            │      │
+   │            │      rejected: license is not explicitly allowed
+   │            rejected: license is not explicitly allowed
+   │
+   ├ MIT - MIT License:
+   ├   - OSI approved
+   ├   - FSF Free/Libre
+   ├ Apache-2.0 - Apache License 2.0:
+   ├   - OSI approved
+   ├   - FSF Free/Libre
+   ├ windows-link v0.1.3
+     └── windows-targets v0.53.3
+         └── windows-sys v0.60.2
+             ├── anstyle-query v1.1.4
+             │   └── anstream v0.6.20
+             │       └── clap_builder v4.5.46
+             │           └── clap v4.5.46
+             │               ├── choose v1.3.7
+             │               └── criterion v0.5.1
+             │                   └── (dev) choose v1.3.7 (*)
+             ├── anstyle-wincon v3.0.10
+             │   └── anstream v0.6.20 (*)
+             ├── errno v0.3.13
+             │   └── rustix v1.0.8
+             │       └── tempfile v3.21.0
+             │           ├── (dev) choose v1.3.7 (*)
+             │           ├── proptest v1.7.0
+             │           │   └── (dev) choose v1.3.7 (*)
+             │           └── rusty-fork v0.3.0
+             │               └── proptest v1.7.0 (*)
+             ├── rustix v1.0.8 (*)
+             ├── tempfile v3.21.0 (*)
+             └── winapi-util v0.1.10
+                 ├── same-file v1.0.6
+                 │   └── walkdir v2.5.0
+                 │       └── criterion v0.5.1 (*)
+                 └── walkdir v2.5.0 (*)
+
+error[rejected]: failed to satisfy license requirements
+   ┌─ /home/cbq2kor/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/windows-sys-0.60.2/Cargo.toml:27:12
+   │
+27 │ license = "MIT OR Apache-2.0"
+   │            ━━━────━━━━━━━━━━
+   │            │      │
+   │            │      rejected: license is not explicitly allowed
+   │            rejected: license is not explicitly allowed
+   │
+   ├ MIT - MIT License:
+   ├   - OSI approved
+   ├   - FSF Free/Libre
+   ├ Apache-2.0 - Apache License 2.0:
+   ├   - OSI approved
+   ├   - FSF Free/Libre
+   ├ windows-sys v0.60.2
+     ├── anstyle-query v1.1.4
+     │   └── anstream v0.6.20
+     │       └── clap_builder v4.5.46
+     │           └── clap v4.5.46
+     │               ├── choose v1.3.7
+     │               └── criterion v0.5.1
+     │                   └── (dev) choose v1.3.7 (*)
+     ├── anstyle-wincon v3.0.10
+     │   └── anstream v0.6.20 (*)
+     ├── errno v0.3.13
+     │   └── rustix v1.0.8
+     │       └── tempfile v3.21.0
+     │           ├── (dev) choose v1.3.7 (*)
+     │           ├── proptest v1.7.0
+     │           │   └── (dev) choose v1.3.7 (*)
+     │           └── rusty-fork v0.3.0
+     │               └── proptest v1.7.0 (*)
+     ├── rustix v1.0.8 (*)
+     ├── tempfile v3.21.0 (*)
+     └── winapi-util v0.1.10
+         ├── same-file v1.0.6
+         │   └── walkdir v2.5.0
+         │       └── criterion v0.5.1 (*)
+         └── walkdir v2.5.0 (*)
+
+error[rejected]: failed to satisfy license requirements
+   ┌─ /home/cbq2kor/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/windows-targets-0.53.3/Cargo.toml:26:12
+   │
+26 │ license = "MIT OR Apache-2.0"
+   │            ━━━────━━━━━━━━━━
+   │            │      │
+   │            │      rejected: license is not explicitly allowed
+   │            rejected: license is not explicitly allowed
+   │
+   ├ MIT - MIT License:
+   ├   - OSI approved
+   ├   - FSF Free/Libre
+   ├ Apache-2.0 - Apache License 2.0:
+   ├   - OSI approved
+   ├   - FSF Free/Libre
+   ├ windows-targets v0.53.3
+     └── windows-sys v0.60.2
+         ├── anstyle-query v1.1.4
+         │   └── anstream v0.6.20
+         │       └── clap_builder v4.5.46
+         │           └── clap v4.5.46
+         │               ├── choose v1.3.7
+         │               └── criterion v0.5.1
+         │                   └── (dev) choose v1.3.7 (*)
+         ├── anstyle-wincon v3.0.10
+         │   └── anstream v0.6.20 (*)
+         ├── errno v0.3.13
+         │   └── rustix v1.0.8
+         │       └── tempfile v3.21.0
+         │           ├── (dev) choose v1.3.7 (*)
+         │           ├── proptest v1.7.0
+         │           │   └── (dev) choose v1.3.7 (*)
+         │           └── rusty-fork v0.3.0
+         │               └── proptest v1.7.0 (*)
+         ├── rustix v1.0.8 (*)
+         ├── tempfile v3.21.0 (*)
+         └── winapi-util v0.1.10
+             ├── same-file v1.0.6
+             │   └── walkdir v2.5.0
+             │       └── criterion v0.5.1 (*)
+             └── walkdir v2.5.0 (*)
+
+error[rejected]: failed to satisfy license requirements
+   ┌─ /home/cbq2kor/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/windows_aarch64_gnullvm-0.53.0/Cargo.toml:26:12
+   │
+26 │ license = "MIT OR Apache-2.0"
+   │            ━━━────━━━━━━━━━━
+   │            │      │
+   │            │      rejected: license is not explicitly allowed
+   │            rejected: license is not explicitly allowed
+   │
+   ├ MIT - MIT License:
+   ├   - OSI approved
+   ├   - FSF Free/Libre
+   ├ Apache-2.0 - Apache License 2.0:
+   ├   - OSI approved
+   ├   - FSF Free/Libre
+   ├ windows_aarch64_gnullvm v0.53.0
+     └── windows-targets v0.53.3
+         └── windows-sys v0.60.2
+             ├── anstyle-query v1.1.4
+             │   └── anstream v0.6.20
+             │       └── clap_builder v4.5.46
+             │           └── clap v4.5.46
+             │               ├── choose v1.3.7
+             │               └── criterion v0.5.1
+             │                   └── (dev) choose v1.3.7 (*)
+             ├── anstyle-wincon v3.0.10
+             │   └── anstream v0.6.20 (*)
+             ├── errno v0.3.13
+             │   └── rustix v1.0.8
+             │       └── tempfile v3.21.0
+             │           ├── (dev) choose v1.3.7 (*)
+             │           ├── proptest v1.7.0
+             │           │   └── (dev) choose v1.3.7 (*)
+             │           └── rusty-fork v0.3.0
+             │               └── proptest v1.7.0 (*)
+             ├── rustix v1.0.8 (*)
+             ├── tempfile v3.21.0 (*)
+             └── winapi-util v0.1.10
+                 ├── same-file v1.0.6
+                 │   └── walkdir v2.5.0
+                 │       └── criterion v0.5.1 (*)
+                 └── walkdir v2.5.0 (*)
+
+error[rejected]: failed to satisfy license requirements
+   ┌─ /home/cbq2kor/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/windows_aarch64_msvc-0.53.0/Cargo.toml:26:12
+   │
+26 │ license = "MIT OR Apache-2.0"
+   │            ━━━────━━━━━━━━━━
+   │            │      │
+   │            │      rejected: license is not explicitly allowed
+   │            rejected: license is not explicitly allowed
+   │
+   ├ MIT - MIT License:
+   ├   - OSI approved
+   ├   - FSF Free/Libre
+   ├ Apache-2.0 - Apache License 2.0:
+   ├   - OSI approved
+   ├   - FSF Free/Libre
+   ├ windows_aarch64_msvc v0.53.0
+     └── windows-targets v0.53.3
+         └── windows-sys v0.60.2
+             ├── anstyle-query v1.1.4
+             │   └── anstream v0.6.20
+             │       └── clap_builder v4.5.46
+             │           └── clap v4.5.46
+             │               ├── choose v1.3.7
+             │               └── criterion v0.5.1
+             │                   └── (dev) choose v1.3.7 (*)
+             ├── anstyle-wincon v3.0.10
+             │   └── anstream v0.6.20 (*)
+             ├── errno v0.3.13
+             │   └── rustix v1.0.8
+             │       └── tempfile v3.21.0
+             │           ├── (dev) choose v1.3.7 (*)
+             │           ├── proptest v1.7.0
+             │           │   └── (dev) choose v1.3.7 (*)
+             │           └── rusty-fork v0.3.0
+             │               └── proptest v1.7.0 (*)
+             ├── rustix v1.0.8 (*)
+             ├── tempfile v3.21.0 (*)
+             └── winapi-util v0.1.10
+                 ├── same-file v1.0.6
+                 │   └── walkdir v2.5.0
+                 │       └── criterion v0.5.1 (*)
+                 └── walkdir v2.5.0 (*)
+
+error[rejected]: failed to satisfy license requirements
+   ┌─ /home/cbq2kor/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/windows_i686_gnu-0.53.0/Cargo.toml:26:12
+   │
+26 │ license = "MIT OR Apache-2.0"
+   │            ━━━────━━━━━━━━━━
+   │            │      │
+   │            │      rejected: license is not explicitly allowed
+   │            rejected: license is not explicitly allowed
+   │
+   ├ MIT - MIT License:
+   ├   - OSI approved
+   ├   - FSF Free/Libre
+   ├ Apache-2.0 - Apache License 2.0:
+   ├   - OSI approved
+   ├   - FSF Free/Libre
+   ├ windows_i686_gnu v0.53.0
+     └── windows-targets v0.53.3
+         └── windows-sys v0.60.2
+             ├── anstyle-query v1.1.4
+             │   └── anstream v0.6.20
+             │       └── clap_builder v4.5.46
+             │           └── clap v4.5.46
+             │               ├── choose v1.3.7
+             │               └── criterion v0.5.1
+             │                   └── (dev) choose v1.3.7 (*)
+             ├── anstyle-wincon v3.0.10
+             │   └── anstream v0.6.20 (*)
+             ├── errno v0.3.13
+             │   └── rustix v1.0.8
+             │       └── tempfile v3.21.0
+             │           ├── (dev) choose v1.3.7 (*)
+             │           ├── proptest v1.7.0
+             │           │   └── (dev) choose v1.3.7 (*)
+             │           └── rusty-fork v0.3.0
+             │               └── proptest v1.7.0 (*)
+             ├── rustix v1.0.8 (*)
+             ├── tempfile v3.21.0 (*)
+             └── winapi-util v0.1.10
+                 ├── same-file v1.0.6
+                 │   └── walkdir v2.5.0
+                 │       └── criterion v0.5.1 (*)
+                 └── walkdir v2.5.0 (*)
+
+error[rejected]: failed to satisfy license requirements
+   ┌─ /home/cbq2kor/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/windows_i686_gnullvm-0.53.0/Cargo.toml:26:12
+   │
+26 │ license = "MIT OR Apache-2.0"
+   │            ━━━────━━━━━━━━━━
+   │            │      │
+   │            │      rejected: license is not explicitly allowed
+   │            rejected: license is not explicitly allowed
+   │
+   ├ MIT - MIT License:
+   ├   - OSI approved
+   ├   - FSF Free/Libre
+   ├ Apache-2.0 - Apache License 2.0:
+   ├   - OSI approved
+   ├   - FSF Free/Libre
+   ├ windows_i686_gnullvm v0.53.0
+     └── windows-targets v0.53.3
+         └── windows-sys v0.60.2
+             ├── anstyle-query v1.1.4
+             │   └── anstream v0.6.20
+             │       └── clap_builder v4.5.46
+             │           └── clap v4.5.46
+             │               ├── choose v1.3.7
+             │               └── criterion v0.5.1
+             │                   └── (dev) choose v1.3.7 (*)
+             ├── anstyle-wincon v3.0.10
+             │   └── anstream v0.6.20 (*)
+             ├── errno v0.3.13
+             │   └── rustix v1.0.8
+             │       └── tempfile v3.21.0
+             │           ├── (dev) choose v1.3.7 (*)
+             │           ├── proptest v1.7.0
+             │           │   └── (dev) choose v1.3.7 (*)
+             │           └── rusty-fork v0.3.0
+             │               └── proptest v1.7.0 (*)
+             ├── rustix v1.0.8 (*)
+             ├── tempfile v3.21.0 (*)
+             └── winapi-util v0.1.10
+                 ├── same-file v1.0.6
+                 │   └── walkdir v2.5.0
+                 │       └── criterion v0.5.1 (*)
+                 └── walkdir v2.5.0 (*)
+
+error[rejected]: failed to satisfy license requirements
+   ┌─ /home/cbq2kor/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/windows_i686_msvc-0.53.0/Cargo.toml:26:12
+   │
+26 │ license = "MIT OR Apache-2.0"
+   │            ━━━────━━━━━━━━━━
+   │            │      │
+   │            │      rejected: license is not explicitly allowed
+   │            rejected: license is not explicitly allowed
+   │
+   ├ MIT - MIT License:
+   ├   - OSI approved
+   ├   - FSF Free/Libre
+   ├ Apache-2.0 - Apache License 2.0:
+   ├   - OSI approved
+   ├   - FSF Free/Libre
+   ├ windows_i686_msvc v0.53.0
+     └── windows-targets v0.53.3
+         └── windows-sys v0.60.2
+             ├── anstyle-query v1.1.4
+             │   └── anstream v0.6.20
+             │       └── clap_builder v4.5.46
+             │           └── clap v4.5.46
+             │               ├── choose v1.3.7
+             │               └── criterion v0.5.1
+             │                   └── (dev) choose v1.3.7 (*)
+             ├── anstyle-wincon v3.0.10
+             │   └── anstream v0.6.20 (*)
+             ├── errno v0.3.13
+             │   └── rustix v1.0.8
+             │       └── tempfile v3.21.0
+             │           ├── (dev) choose v1.3.7 (*)
+             │           ├── proptest v1.7.0
+             │           │   └── (dev) choose v1.3.7 (*)
+             │           └── rusty-fork v0.3.0
+             │               └── proptest v1.7.0 (*)
+             ├── rustix v1.0.8 (*)
+             ├── tempfile v3.21.0 (*)
+             └── winapi-util v0.1.10
+                 ├── same-file v1.0.6
+                 │   └── walkdir v2.5.0
+                 │       └── criterion v0.5.1 (*)
+                 └── walkdir v2.5.0 (*)
+
+error[rejected]: failed to satisfy license requirements
+   ┌─ /home/cbq2kor/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/windows_x86_64_gnu-0.53.0/Cargo.toml:26:12
+   │
+26 │ license = "MIT OR Apache-2.0"
+   │            ━━━────━━━━━━━━━━
+   │            │      │
+   │            │      rejected: license is not explicitly allowed
+   │            rejected: license is not explicitly allowed
+   │
+   ├ MIT - MIT License:
+   ├   - OSI approved
+   ├   - FSF Free/Libre
+   ├ Apache-2.0 - Apache License 2.0:
+   ├   - OSI approved
+   ├   - FSF Free/Libre
+   ├ windows_x86_64_gnu v0.53.0
+     └── windows-targets v0.53.3
+         └── windows-sys v0.60.2
+             ├── anstyle-query v1.1.4
+             │   └── anstream v0.6.20
+             │       └── clap_builder v4.5.46
+             │           └── clap v4.5.46
+             │               ├── choose v1.3.7
+             │               └── criterion v0.5.1
+             │                   └── (dev) choose v1.3.7 (*)
+             ├── anstyle-wincon v3.0.10
+             │   └── anstream v0.6.20 (*)
+             ├── errno v0.3.13
+             │   └── rustix v1.0.8
+             │       └── tempfile v3.21.0
+             │           ├── (dev) choose v1.3.7 (*)
+             │           ├── proptest v1.7.0
+             │           │   └── (dev) choose v1.3.7 (*)
+             │           └── rusty-fork v0.3.0
+             │               └── proptest v1.7.0 (*)
+             ├── rustix v1.0.8 (*)
+             ├── tempfile v3.21.0 (*)
+             └── winapi-util v0.1.10
+                 ├── same-file v1.0.6
+                 │   └── walkdir v2.5.0
+                 │       └── criterion v0.5.1 (*)
+                 └── walkdir v2.5.0 (*)
+
+error[rejected]: failed to satisfy license requirements
+   ┌─ /home/cbq2kor/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/windows_x86_64_gnullvm-0.53.0/Cargo.toml:26:12
+   │
+26 │ license = "MIT OR Apache-2.0"
+   │            ━━━────━━━━━━━━━━
+   │            │      │
+   │            │      rejected: license is not explicitly allowed
+   │            rejected: license is not explicitly allowed
+   │
+   ├ MIT - MIT License:
+   ├   - OSI approved
+   ├   - FSF Free/Libre
+   ├ Apache-2.0 - Apache License 2.0:
+   ├   - OSI approved
+   ├   - FSF Free/Libre
+   ├ windows_x86_64_gnullvm v0.53.0
+     └── windows-targets v0.53.3
+         └── windows-sys v0.60.2
+             ├── anstyle-query v1.1.4
+             │   └── anstream v0.6.20
+             │       └── clap_builder v4.5.46
+             │           └── clap v4.5.46
+             │               ├── choose v1.3.7
+             │               └── criterion v0.5.1
+             │                   └── (dev) choose v1.3.7 (*)
+             ├── anstyle-wincon v3.0.10
+             │   └── anstream v0.6.20 (*)
+             ├── errno v0.3.13
+             │   └── rustix v1.0.8
+             │       └── tempfile v3.21.0
+             │           ├── (dev) choose v1.3.7 (*)
+             │           ├── proptest v1.7.0
+             │           │   └── (dev) choose v1.3.7 (*)
+             │           └── rusty-fork v0.3.0
+             │               └── proptest v1.7.0 (*)
+             ├── rustix v1.0.8 (*)
+             ├── tempfile v3.21.0 (*)
+             └── winapi-util v0.1.10
+                 ├── same-file v1.0.6
+                 │   └── walkdir v2.5.0
+                 │       └── criterion v0.5.1 (*)
+                 └── walkdir v2.5.0 (*)
+
+error[rejected]: failed to satisfy license requirements
+   ┌─ /home/cbq2kor/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/windows_x86_64_msvc-0.53.0/Cargo.toml:26:12
+   │
+26 │ license = "MIT OR Apache-2.0"
+   │            ━━━────━━━━━━━━━━
+   │            │      │
+   │            │      rejected: license is not explicitly allowed
+   │            rejected: license is not explicitly allowed
+   │
+   ├ MIT - MIT License:
+   ├   - OSI approved
+   ├   - FSF Free/Libre
+   ├ Apache-2.0 - Apache License 2.0:
+   ├   - OSI approved
+   ├   - FSF Free/Libre
+   ├ windows_x86_64_msvc v0.53.0
+     └── windows-targets v0.53.3
+         └── windows-sys v0.60.2
+             ├── anstyle-query v1.1.4
+             │   └── anstream v0.6.20
+             │       └── clap_builder v4.5.46
+             │           └── clap v4.5.46
+             │               ├── choose v1.3.7
+             │               └── criterion v0.5.1
+             │                   └── (dev) choose v1.3.7 (*)
+             ├── anstyle-wincon v3.0.10
+             │   └── anstream v0.6.20 (*)
+             ├── errno v0.3.13
+             │   └── rustix v1.0.8
+             │       └── tempfile v3.21.0
+             │           ├── (dev) choose v1.3.7 (*)
+             │           ├── proptest v1.7.0
+             │           │   └── (dev) choose v1.3.7 (*)
+             │           └── rusty-fork v0.3.0
+             │               └── proptest v1.7.0 (*)
+             ├── rustix v1.0.8 (*)
+             ├── tempfile v3.21.0 (*)
+             └── winapi-util v0.1.10
+                 ├── same-file v1.0.6
+                 │   └── walkdir v2.5.0
+                 │       └── criterion v0.5.1 (*)
+                 └── walkdir v2.5.0 (*)
+
+advisories ok, bans ok, licenses FAILED, sources ok
